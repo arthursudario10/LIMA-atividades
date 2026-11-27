@@ -8,8 +8,6 @@ A Athlon Sports é uma loja fictícia de artigos esportivos, criada para apresen
 
 Desenvolver uma página web utilizando diferentes tipos de listas e tabelas em HTML, aplicando recursos de organização, alinhamento, formatação e mesclagem de células.
 
-A atividade também busca aprimorar a estruturação de conteúdo, a semântica do HTML e a estilização dos elementos com CSS, tornando as informações mais claras e acessíveis ao usuário.
-
 ## Tecnologias utilizadas
 
 - **HTML5:** estruturação e organização do conteúdo da página.
